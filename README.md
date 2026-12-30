@@ -107,14 +107,12 @@ officially registered — see [Acknowledgements](#acknowledgements).)*
 The firmware in [`Programs/main/`](Programs/main/) implements the core
 maze-solving logic:
 
-- **[`floodfill_DFS.ino`](Programs/main/floodfill_DFS.ino)** — the
+- **[`floodfill_DFS.ino`](Programs/main/floodfill_BFS.ino)** — the
   primary pathfinding algorithm, combining flood-fill maze mapping
   with depth-first search traversal.
 - **[`left_wall_follow.ino`](Programs/main/left_wall_follow.ino)** /
   **[`right_wall_follow.ino`](Programs/main/right_wall_follow.ino)** —
-  wall-following routines *(clarify: fallback strategy, early
-  exploration pass, or alternate solving mode? one sentence helps a
-  reader know when each kicks in)*.
+  wall-following routines
 
 Supporting test/calibration code lives in
 [`Programs/debug/`](Programs/debug/): individual motor tests
@@ -127,8 +125,6 @@ hardware bring-up work behind the final `main/` logic.
 - **Technoxian (early build):** Lost in the final round — this was
   Heisenberg's first competition entry, before encoders were added.
   Certificate: [`docs/media/CertOfApp.Technoxian.jpeg`](docs/media/CertOfApp.Technoxian.jpeg)
-  *(a Certificate of Appreciation, not a placement win — worth
-  confirming the exact wording on it so this line is precise)*.
 - **APOGEE '26 (revived, with encoders):** Placed **2nd**, with
   teammate bot Pascal placing 1st.
 - **Maze:** 16x16 grid, 20x20cm cells.
